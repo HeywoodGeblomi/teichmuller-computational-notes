@@ -33,6 +33,6 @@ So the nonvarying verdict for our two strata comes from Chen–Möller (arXiv 11
 
 Because both strata are nonvarying, every Teichmüller curve in them, including each Prym eigenform curve, has the same L (and the same area Siegel–Veech constant). One curve can stand in for the others for that sum only.
 
-It does not say how L splits into individual exponents. For ΩE_D(6), Möller (arXiv:1111.2624, §5, Prop. 5.1) fixes only the H^- (Prym) exponents at {1, 1/7}, so the H^+ pair is constrained only by λ1⁺ + λ2⁺ = 6/7. Yu–Zuo (arXiv:1203.6053) computes Harder–Narasimhan (Weierstrass) slopes, not individual Lyapunov exponents, and ΩE_D(6) is not algebraically primitive (its trace field has degree ≤ 2 < 4 (trace field Q(√D), McMullen 2006)). By Eskin–Kontsevich–Möller–Zorich (Geom. Topol. 2018), HN partial sums give lower bounds for (λ1⁺, λ2⁺), not equality.
+It does not say how L splits into individual exponents. For ΩE_D(6), Möller (arXiv:1111.2624, §5, Prop. 5.1) fixes only the H^- (Prym) exponents at {1, 1/7}, so the H^+ pair is constrained only by λ1⁺ + λ2⁺ = 6/7. Yu–Zuo (arXiv:1203.6053) computes Harder–Narasimhan (Weierstrass) slopes, not individual Lyapunov exponents, and ΩE_D(6) is not algebraically primitive (trace field Q(√D) of degree ≤ 2 < 4; McMullen 2006). By Eskin–Kontsevich–Möller–Zorich (Geom. Topol. 2018), HN partial sums give lower bounds for (λ1⁺, λ2⁺), not equality.
 
 So the literature does not establish the 4/7, 2/7 split for ΩE_D(6). Keeping `promote_ready = false` is justified on literature grounds as well as computational ones.
