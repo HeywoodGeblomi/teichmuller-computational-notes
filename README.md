@@ -2,7 +2,7 @@
 
 An index of seven small, separate repositories on Lyapunov exponents of Prym / Teichmüller curves. They were folded here so there is one front door. Each source repository is archived (read-only) and stays as the record. Nothing was copied out of them and nothing was deleted.
 
-This index makes no claims of its own. The "4/7, 2/7" split for ΩE_5(6) is a candidate from the literature (Yu–Zuo, Möller, Eskin–Kontsevich–Zorich). The sources describe it as a candidate that is not measured or proved here. Read each source's own README and NON_CLAIMS for its scope.
+This index makes no claims of its own. The "4/7, 2/7" split for ΩE_D(6) is a candidate from the literature (Yu–Zuo, Möller, Eskin–Kontsevich–Zorich). The sources describe it as a candidate that is not measured or proved here. Read each source's own README and NON_CLAIMS for its scope.
 
 ## Sources
 
@@ -10,7 +10,7 @@ Each row gives the source, one line on what it holds, and the last commit before
 
 | Source (archived) | What it holds | Last commit at fold |
 | --- | --- | --- |
-| [omega-ed6-h1plus-measure](https://github.com/HeywoodGeblomi/omega-ed6-h1plus-measure) | Measure-average engine for λ1⁺, λ2⁺ on H1⁺ of ΩE_5(6). Candidate 4/7 + 2/7. `promote_ready = false`. | [`b7c4a7a`](https://github.com/HeywoodGeblomi/omega-ed6-h1plus-measure/commit/b7c4a7a56595eb26f26324318613f3c61fe53a28) |
+| [omega-ed6-h1plus-measure](https://github.com/HeywoodGeblomi/omega-ed6-h1plus-measure) | Measure-average engine for λ1⁺, λ2⁺ on H1⁺ of ΩE_D(6). Candidate 4/7 + 2/7. `promote_ready = false`. | [`b7c4a7a`](https://github.com/HeywoodGeblomi/omega-ed6-h1plus-measure/commit/b7c4a7a56595eb26f26324318613f3c61fe53a28) |
 | [omega-ed6-uniqueness-lemma](https://github.com/HeywoodGeblomi/omega-ed6-uniqueness-lemma) | Uniqueness lemma for the path-local 2:1 splitting (4/7, 2/7). Not a measurement of the global average. | [`b308655`](https://github.com/HeywoodGeblomi/omega-ed6-uniqueness-lemma/commit/b308655d765fbe8fa43038fb0bcdee9d8f9ea759) |
 | [a-to-ratio-check](https://github.com/HeywoodGeblomi/a-to-ratio-check) | Core-only Lean 4 check of the stored matrices A and M_plus (r = s², ρ = s³). | [`4001456`](https://github.com/HeywoodGeblomi/a-to-ratio-check/commit/4001456bb5b2eb47719eb756db5bf721ef166522) |
 | [a-to-ratio-lean](https://github.com/HeywoodGeblomi/a-to-ratio-lean) | Lean 4 toy proof of an exact 2:1 growth ratio, with a sign-choice caveat. | [`c9bc7a4`](https://github.com/HeywoodGeblomi/a-to-ratio-lean/commit/c9bc7a40a1e6e63f44ab0963dfdbe4f33e0c61be) |
