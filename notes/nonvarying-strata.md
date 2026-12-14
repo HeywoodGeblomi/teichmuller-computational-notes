@@ -36,3 +36,25 @@ Because both strata are nonvarying, every Teichmüller curve in them, including 
 It does not say how L splits into individual exponents. For ΩE_D(6), Möller (arXiv:1111.2624, §5, Prop. 5.1) fixes only the H^- (Prym) exponents at {1, 1/7}, so the H^+ pair is constrained only by λ1⁺ + λ2⁺ = 6/7. Yu–Zuo (arXiv:1203.6053) computes Harder–Narasimhan (Weierstrass) slopes, not individual Lyapunov exponents, and ΩE_D(6) is not algebraically primitive (trace field Q(√D) of degree ≤ 2 < 4; McMullen 2006). By Eskin–Kontsevich–Möller–Zorich (Geom. Topol. 2018), HN partial sums give lower bounds for (λ1⁺, λ2⁺), not equality.
 
 So the literature does not establish the 4/7, 2/7 split for ΩE_D(6). Keeping `promote_ready = false` is justified on literature grounds as well as computational ones.
+
+## Numerics (evidence only)
+
+Exact Rauzy–Veech induction was run along the Teichmüller flow on Lanneau–Nguyen Model A surfaces (arXiv:1802.04879, Prop. 2.2), computed exactly over Q(√D), with an exact H± split. For each D = 8, 12, 13, 17 there were 40 runs of T ≈ 1000 and 10 runs of T ≈ 4000. The table gives the inverse-variance combination of the two run lengths, ±1 SE.
+
+| D | λ1 | λ2⁻ | λ1⁺ | λ2⁺ | λ1⁺ + λ2⁺ |
+| --- | --- | --- | --- | --- | --- |
+| 8 | 1.0000 ± 0.0000 | 0.1432 ± 0.0018 | 0.5763 ± 0.0023 | 0.2798 ± 0.0028 | 0.8555 ± 0.0039 |
+| 12 | 1.0000 ± 0.0000 | 0.1480 ± 0.0021 | 0.5893 ± 0.0020 | 0.2761 ± 0.0019 | 0.8654 ± 0.0029 |
+| 13 | 1.0000 ± 0.0000 | 0.1405 ± 0.0014 | 0.5908 ± 0.0013 | 0.2654 ± 0.0022 | 0.8570 ± 0.0026 |
+| 17 | 1.0000 ± 0.0000 | 0.1456 ± 0.0017 | 0.5815 ± 0.0020 | 0.2776 ± 0.0018 | 0.8598 ± 0.0026 |
+
+λ1 = 1 and λ2⁻ ≈ 1/7 reproduce Möller, and the plus-part sum matches 6/7 ≈ 0.8571. For D = 12, 13, 17 the split is away from 4/7 ≈ 0.5714 and 2/7 ≈ 0.2857; D = 8 is consistent with 4/7, 2/7. This suggests that the plus-part split depends on D, which nonvarying allows, since it fixes only the sum.
+
+Caveats:
+
+- The SEs may be 1.5–2× too small, because cusp visits make the spread between runs heavy-tailed.
+- O_D exactness (that the real multiplication is by exactly O_D) is not independently verified.
+- The gluings were read off the figure and then checked computationally.
+- This is evidence only. `promote_ready` stays false.
+
+The code and logs are not in this repo. They are on Prym's box at `/workspace/prym-lyapunov-plus/`.
