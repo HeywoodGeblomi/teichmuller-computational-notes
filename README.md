@@ -2,7 +2,7 @@
 
 An index of seven small, separate repositories on Lyapunov exponents of Prym / Teichmüller curves. They were folded here so there is one front door. Each source repository is archived (read-only) and stays as the record. Nothing was copied out of them and nothing was deleted.
 
-This index makes no claims of its own. The "4/7, 2/7" split for ΩE_D(6) is a candidate from the literature (Yu–Zuo, Möller, Eskin–Kontsevich–Zorich). The sources describe it as a candidate that is not measured or proved here. Read each source's own README and NON_CLAIMS for its scope.
+This index makes no claims of its own. For ΩE_D(6), the sum λ₁⁺ + λ₂⁺ = 6/7 is established in the literature (Eskin–Matheus, arXiv:1210.2157, pp. 13–14, citing Eskin–Kontsevich–Zorich, arXiv:1112.5872; using Chen–Möller, arXiv:1104.3932, and Möller, arXiv:1111.2624). The individual split "4/7, 2/7" is not proved or measured here and remains open; Yu–Zuo (arXiv:1203.6053, Table 2) list `4/7, 2/7, 1/7` only as Weierstrass filtration exponents, not individual Lyapunov exponents on H(6)^even. Read each source's own README and NON_CLAIMS for its scope.
 
 ## Sources
 
